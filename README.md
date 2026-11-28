@@ -56,15 +56,6 @@ flowchart LR
 3. 👀 **Preview** — browse the folder tree exactly as it'll look.
 4. ✅ **Organise** — hit go. Duplicates stay safe, nothing is lost.
 
-## 🚀 Quick start
-
-📦 **Download** the zip → **unzip** anywhere → run **`Organise.exe`**.
-
-No install, no admin rights, no setup. Just open it and sort. ⚡
-
-## 💬 Feedback
-
-🐞 Found a bug or have an idea? Message me on Telegram **[@smokiex0](https://t.me/smokiex0)** or Discord **smokiex08**.
 
 <div align="center">
 
